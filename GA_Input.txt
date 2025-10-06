@@ -1,0 +1,14 @@
+3
+12
+5
+2
+.85
+.05
+
+
+nparam
+lchrom
+ipopsize
+maxgen
+pcross
+pmute

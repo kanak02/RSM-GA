@@ -1,0 +1,16 @@
+4
+95
+390
+4
+0.2
+0.8
+4
+0.5
+1.2
+
+string length for variable_1	
+minimum and maximum bound on variable_1
+string length for variable_2	
+minimum and maximum bound on variable_2
+string length for variable_3	
+minimum and maximum bound on variable_3
